@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="376.92817810161887" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="376.92817810161887" y="0" width="82.96696471189738" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.89514281351626" y="0" width="0.058755102103807036" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="459.9538979156201" y="0" width="0.04610208437995947" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="377.09196873587746" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="377.09196873587746" y="0" width="82.80338082193171" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.89534955780914" y="0" width="0.058639256137995865" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="459.95398881394715" y="0" width="0.0460111860528411" height="8" fill="#000080"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -36,7 +36,7 @@
                                 Kotlin
                             </div>
                             <small>
-                                <div>81.94%</div>
+                                <div>81.98%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -60,7 +60,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>18.04%</div>
+                                <div>18%</div>
                             </small>
                         </div>
                         <div class="field language details">
