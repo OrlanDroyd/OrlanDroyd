@@ -21,11 +21,11 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="388.84275318719733" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="388.84275318719733" y="0" width="70.92485238266374" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.7676055698611" y="0" width="0.14275657851390647" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="459.91036214837504" y="0" width="0.05022718328808862" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="459.96058933166313" y="0" width="0.039410668336922416" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="389.43958858766007" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="389.43958858766007" y="0" width="70.32996620352408" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.76955479118413" y="0" width="0.14155919970117384" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="459.91111399088527" y="0" width="0.049805899969880364" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="459.9609198908552" y="0" width="0.039080109144810186" height="8" fill="#000080"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                                 Kotlin
                             </div>
                             <small>
-                                <div>84.53%</div>
+                                <div>84.66%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -72,7 +72,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>15.42%</div>
+                                <div>15.29%</div>
                             </small>
                         </div>
                         <div class="field language details">
